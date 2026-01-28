@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew.bat build:*)",
+      "Bash(./gradlew.bat run:*)",
+      "Bash(java -jar build/libs/ExampleWeatherMCP-1.0-SNAPSHOT.jar:*)",
+      "Bash(.gradlew.bat build:*)",
+      "Bash(cmd /c:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(./gradlew run:*)",
+      "mcp__deepwiki__ask_question",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"cd ''G:\\\\AI\\\\Projects\\\\ExampleWeatherMCP\\\\ExampleWeatherMCP''; .\\\\gradlew.bat build 2>&1\")",
+      "Bash(powershell -Command \"cd ''G:\\\\AI\\\\Projects\\\\ExampleWeatherMCP\\\\ExampleWeatherMCP''; .\\\\gradlew.bat run 2>&1\")",
+      "Bash(powershell:*)"
+    ]
+  }
+}
